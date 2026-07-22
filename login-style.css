@@ -1,0 +1,46 @@
+body {
+    background-color: gray ;
+    height: 100%;
+    margin:0;
+}
+
+.main-container {
+    display:flex;
+}
+
+.first-container {
+    border: 1px solid red;
+    width: 50%;
+}
+
+.second-container { 
+    border: 1px solid green;
+    padding:20x;
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icono {
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+}
+
+form {
+    display:flex;
+    flex-direction: column;
+    border: 2px solid blue;
+    padding: 20px;
+    gap: 10px;
+    width:400px ;
+    height: 600px;
+    justify-content: center;
+}
+
+@media (max-width: 780px){
+    .first-container{
+        display: none;
+    }
+}
